@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I Watch Stuff</title>
+<meta name="description" content="A scrapbook of everything Umair19 has watched: a top 10, lists by mood, and every title, searchable.">
+<meta name="theme-color" content="#d8241b">
+<link rel="canonical" href="https://umair-habibx123.github.io/i-watch-stuff/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="I Watch Stuff">
+<meta property="og:description" content="My top 10, lists for every mood, and everything else I've watched.">
+<meta property="og:url" content="https://umair-habibx123.github.io/i-watch-stuff/">
+<meta property="og:image" content="https://umair-habibx123.github.io/i-watch-stuff/social-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d8241b'/%3E%3Cpath d='M3 15q13-13 26 0-13 11-26 0z' fill='%23f4ead8'/%3E%3Ccircle cx='16' cy='15' r='5' fill='%23120f0e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#top10">Skip to the top 10</a>
+
+<header class="hero">
+  <nav aria-label="Sections">
+    <a href="#top10">Top 10</a>
+    <a href="#lists">Lists</a>
+    <a href="#everything">Everything</a>
+    <a href="#next">Up next</a>
+  </nav>
+  <h1 id="banner" aria-label="I watch stuff"></h1>
+  <div class="face">
+    <svg id="eyes" role="img" aria-label="Two halftone eyes, one of them crying"></svg>
+    <div class="note">
+      <p class="hand" id="tally"></p>
+      <p>Avatar: The Last Airbender started it.</p>
+      <a class="stamp" href="#everything">See all of it</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="top10" class="wall" data-torn>
+    <h2>Top 10, No Debate</h2>
+    <p class="hand">You can disagree. You'd be wrong.</p>
+    <ol id="posters"></ol>
+  </section>
+
+  <section id="lists" class="book" data-torn>
+    <h2>Pick a mood</h2>
+    <div class="spread">
+      <div class="labels" id="labels" role="group" aria-label="Lists"></div>
+      <article class="page" id="page" aria-live="polite"></article>
+    </div>
+  </section>
+
+  <section id="everything" class="index" data-torn>
+    <h2>Everything</h2>
+    <form id="filters" role="search">
+      <label class="find">Search<input id="q" type="search" placeholder="Title or year" autocomplete="off"></label>
+      <label>Kind<select id="kind"></select></label>
+      <label>Genre<select id="genre"></select></label>
+      <label>Decade<select id="decade"></select></label>
+      <label>Sort by<select id="sort">
+        <option value="rating">Highest rated</option>
+        <option value="new">Newest</option>
+        <option value="old">Oldest</option>
+        <option value="az">A to Z</option>
+      </select></label>
+    </form>
+    <p class="count"><span id="count" role="status"></span> <button type="button" id="clear" hidden>Clear filters</button></p>
+    <ul id="rows"></ul>
+  </section>
+
+  <section id="next" class="next" data-torn>
+    <div>
+      <h2>Up next</h2>
+      <p class="hand">On my radar. Don't spoil anything.</p>
+      <ul id="tickets"></ul>
+    </div>
+    <div class="log">
+      <h2>Watched in 2027</h2>
+      <ul id="log"></ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="big">Seen something I haven't?</p>
+  <p><a class="stamp" id="imdb" href="#">Find me on IMDb</a></p>
+  <p class="small">Ratings are from IMDb<span id="updated"></span>. This is a personal page and isn't connected to IMDb. <a href="#banner">Back to top</a></p>
+</footer>
+
+<script src="watching.js?v=63454a90"></script>
+<script src="app.js"></script>
+</body>
+</html>

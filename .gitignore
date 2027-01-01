@@ -1,0 +1,21 @@
+# ---- IMDb exports (these include private ratings) ----
+imdb-exports/
+*.csv
+
+# ---- Made by update.mjs ----
+watching.backup.js
+watching.js.tmp
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+
+# ---- Logs & temp ----
+*.log
+tmp/
+.claude/
